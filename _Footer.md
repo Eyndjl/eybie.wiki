@@ -1,1 +1,0 @@
-Eyndjl :copyright: 2022
